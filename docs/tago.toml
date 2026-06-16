@@ -1,0 +1,10 @@
+title       = "douyu"
+baseURL     = "https://douyu-cli.tamnd.com/"
+description = "Douyu (斗鱼) live streaming content from the terminal"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/douyu-cli"
